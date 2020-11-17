@@ -17,5 +17,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
 
 ## For Future Sprints / Dev-teams
-You get to make a new Cognito instance and direct the frontend to that.
+You get to make a new Cognito instance and direct the frontend to that. See [This Link](https://github.com/revaturelabs/client-engagement-portal-front/wiki/Cognito) for more info.
 Good luck, have fun, and Godspeed.
