@@ -14,7 +14,16 @@ AWS Amplify is a set of products and tools that enables mobile and front-end web
 The Amplify Framework consists of 3 components including libraries, UI components, and a CLI toolchain. Components can be used together or on their own. Organized by use case, Amplify Libraries and UI components are powered by AWS services. They are open source and work with your existing front-end frameworks (React, React Native, Angular, Vue, Ionic) and iOS/Android IDEs. The Amplify Command Line Interface (CLI) is a toolchain to create and maintain serverless backends on AWS. Configure cloud functionality by following a simple, interactive workflow for specifying app capabilities, including the data model and auth requirements
 
 ## Utilizing Amplify / Cognito.
-Whenever you want to interact with cognito you will need to import {Auth} from 'aws-amplify'. For this application, the two methods we use to interact with cognito are auth.signIn(email, password) and auth.signOut(). auth.signIn returns a cognito user-session object, which contains the access token and session variables, among many, many other things. While the user is signed in, the front-end sends the back-end a jwt token in the header of every request. Within the front-end, you can access any session variable of the user via the returned cognito user-session object.
+Whenever you want to interact with cognito you will need to import {Auth} from 'aws-amplify'. For this application, the methods we use to interact with cognito are:
+* auth.signIn() returns a cognito user-session object, which contains the access token and session variables, among many, many other things.
+* auth.signOut() signs the current user out. Shocker.
+* Auth.signup() is used for adding a user into the user pool.
+* auth.currentUserInfo() is a promise that returns all of the information of the current user.
+* Auth.currentSession().getAccessToken().getJwtToken() returns the JWT token for being passed into the header of all axios methods. 
+
+***
+
+While the user is signed in, the front-end sends the back-end a jwt token in the header of every request. Within the front-end, you can access any session variable of the user via the returned cognito user-session object. 
 
 Check out [This Link](https://docs.amplify.aws/cli/start/install#install-the-amplify-cli) for more info.
 
