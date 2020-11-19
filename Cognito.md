@@ -6,7 +6,7 @@
 * Instructions for Next Sprint.
 
 ## What is Cognito?
-Amazon Cognito is a simple user identity and data synchronization service that helps you securely manage and synchronize app data for your users across their mobile devices. You can create unique identities for your users through a number of public login providers (Amazon, Facebook, and Google) and also support unauthenticated guests. You can save app data locally on users’ devices allowing your applications to work even when the devices are offline. With Amazon Cognito, you can save any kind of user data in the AWS Cloud, such as app preferences or game state, without writing any backend code or managing any infrastructure.
+Amazon Cognito is a simple user identity and data synchronization service that helps you securely manage and synchronize app data for your users across their mobile devices. You can create unique identities for your users through a number of public login providers (Amazon, Facebook, and Google) and also support unauthenticated guests. You can save app data locally on users’ devices allowing your applications to work even when the devices are offline. With Amazon Cognito, you can save any kind of user data in the AWS Cloud, such as app preferences or game state, without writing any backend code or managing any infrastructure. We access Amazon Cognito via Amazon Amplify
 
 ## What is Amplify?
 AWS Amplify is a set of products and tools that enables mobile and front-end web developers to build and deploy secure, scalable full-stack applications, powered by AWS. With Amplify, you can configure app backends in minutes, connect them to your app in just a few lines of code, and deploy static web apps in three steps.
