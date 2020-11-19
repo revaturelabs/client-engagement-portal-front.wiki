@@ -19,9 +19,9 @@ Whenever you want to interact with cognito you will need to import {Auth} from '
 Check out [This Link](https://docs.amplify.aws/cli/start/install#install-the-amplify-cli) for more info.
 
 ## Instructions for the Next Sprint.
-Step one: panic. 
-Step two: delete the amplify folder in the front end.
-Step three: run "npm install -g @aws-amplify/cli".
-Step four: run "amplify configure". It will prompt log in to AWS and prompt you to configure an IAM user within the desired region.
-Step five:
+* Step one: panic. 
+* Step two: delete the amplify folder in the front end.
+* Step three: run "npm install -g @aws-amplify/cli".
+* Step four: run "amplify configure". It will prompt log in to AWS and prompt you to configure an IAM user within the desired region.
+* Step five:
 Check out [This Link](https://docs.amplify.aws/cli/start/install#install-the-amplify-cli) for more info.
