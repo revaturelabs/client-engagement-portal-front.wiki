@@ -1,3 +1,5 @@
+
+![Logo](https://cdn.discordapp.com/attachments/760248108495274024/778004613910888458/RevatureWithText.png)
 ## Main Component
 The Main Component contains the router defining the URL Paths and their corresponding components or views to be rendered per path.
 * "/" redirects to "/login".
