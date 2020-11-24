@@ -1,13 +1,35 @@
 
 ![Logo](https://cdn.discordapp.com/attachments/760248108495274024/778004613910888458/RevatureWithText.png)
-## Main Component
-The Main Component contains the router defining the URL Paths and their corresponding components or views to be rendered per path.
+## App.tsx
+The Main Component that contains the router defining the URL Paths and their corresponding components or views to be rendered per path.
 * "/" redirects to "/login".
 * "/login" rendered the LoginPage view.
 * "/home" renders the HomePage view. (The Client Homepage Specifically)
 * "/admin" renders the AdminPage view.
 * "/batch/:batchID" renders the Batch Information view
 * "/loading" renders the loading view [intermediary to determine what type of account the user is and redirects them appropriately]
+# Views
+
+## Admin Page
+Contains:
+* NavBar
+* Batch Forms
+* New Client Button
+## Batch Information Page
+Contains:
+* NavBar
+* BatchInformation
+## Home Page (Client)
+Displays Spinner While Loading Batch Cards
+Contains:
+* NavBar
+* Batch Cards
+## Loading Page
+intermediary page to determine what type of account the user is and redirects them appropriately
+## Login Component
+Contains:
+* Login Component
+# Components
 
 ## NavBar Component
 The NavBar Component includes a logo, welcome text, and a drop-down menu. The Navbar and menu currently possess the following functionalities:
@@ -53,25 +75,5 @@ Default content to display when the signed in client has no batches.
 ## Request Batch Card Modal
 ...
 
-# Views
 
-## Admin Page
-Contains:
-* NavBar
-* Batch Forms
-* New Client Button
-## Batch Information Page
-Contains:
-* NavBar
-* BatchInformation
-## Home Page (Client)
-Displays Spinner While Loading Batch Cards
-Contains:
-* NavBar
-* Batch Cards
-## Loading Page
-intermediary page to determine what type of account the user is and redirects them appropriately
-## Login Component
-Contains:
-* Login Component
 
