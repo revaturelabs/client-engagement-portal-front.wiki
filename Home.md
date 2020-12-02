@@ -2,7 +2,7 @@
 ![Logo](https://cdn.discordapp.com/attachments/760248108495274024/778004613910888458/RevatureWithText.png)
 ## Contents
 * What is the Client Engagement Portal?
-* What is the Client Enagaement Portal For?
+* What is the Client Engagement Portal For?
 * How To Get Started.
 * Wiki Index.
 ## What is the Client Engagement Portal? 
