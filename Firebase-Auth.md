@@ -28,14 +28,14 @@ If the token is validated, the aspect proceeds to the secure endpoint.
 
 From the previous sprint, roles of admin or client were being stored in Cognito for frontend authentication of UI/UX pages. In order to implement this with Firebase we utilized custom claims creation on the backend via the Firebase admin-SDK and were able to receive those roles on the front end on sign-in as well. 
 
-Backend claims:
+*Backend claims:*
 ```
 	Map<String, Object> claims = new HashMap<String, Object>();
 	claims.put("role", "admin");
 	UserRecord userRecord = FirebaseAuth.getInstance().getUserByEmail(email);
 	FirebaseAuth.getInstance().setCustomUserClaims(userRecord.getUid(), claims);
 ```
-Frontend claims:
+*Frontend claims:*
 
 After receiving a firebaseUser from 
 ```
