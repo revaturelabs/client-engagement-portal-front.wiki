@@ -43,7 +43,7 @@ Contains:
 * PrivateRoute
 
 For Future Sprints:
-The first if statement should be based on a different value ![see Firebase wiki for more information](https://github.com/revaturelabs/client-engagement-portal-front/wiki/Firebase-Auth) 
+The first if statement should be based on a different value [see Firebase wiki for more information](https://github.com/revaturelabs/client-engagement-portal-front/wiki/Firebase-Auth) 
 
 Side-Effects:
 Currently leaves an unauthorized user indefinitely on the loading page if they tried to access /admin or /home.
