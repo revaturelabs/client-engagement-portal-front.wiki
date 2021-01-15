@@ -7,7 +7,7 @@ The Main Component that contains the router defining the URL Paths and their cor
 * "/home" renders the HomePage view. (The Client Homepage Specifically)
 * "/admin" renders the AdminPage view.
 * "/batch/:batchID" renders the Batch Information view
-* "/loading" renders the loading view [intermediary to determine what type of account the user is and redirects them appropriately]
+* "/loading" renders the loading view [should be refactored as just a component for next sprint]
 # Views
 
 ## Admin Page
@@ -29,11 +29,38 @@ intermediary page to determine what type of account the user is and redirects th
 ## Login Component
 Contains:
 * Login Component
+
 # Components
+
+## PrivateRoutes
+
+Functionalities:
+These private route components check the current redux state of the user for their existence and role. If the user is authenticated they are provided access to the private components, if not then they are redirected to the login page or their respective admin/client home.
+
+Contains:
+* PrivateAdminRoute
+* PrivateClientRoute
+* PrivateRoute
+
+For Future Sprints:
+The first if statement should be based on a different value !(see Firebase wiki future sprints for more information)[https://github.com/revaturelabs/client-engagement-portal-front/wiki/Firebase-Auth] 
+
+Side-Effects:
+Currently leaves an unauthorized user indefinitely on the loading page if they tried to access /admin or /home.
+
+## FirebaseContainer:
+
+Contains:
+* Firebase Config object
+* useEffect() for page refreshes and persisting a user's session.
+* A secondary Firebase App for adding new clients via an admin's portal.
+
+Functionality:
+Wraps the application to provide the current firebase application state and configuration. Allows us to access the current session of the user within any child components.
 
 ## NavBar Component
 The NavBar Component includes a logo, welcome text, and a drop-down menu. The Navbar and menu currently possess the following functionalities:
-* Welcomes the User by name.
+* Welcomes the User by name if they are an admin or by company name if a client.
 * Open Menu
 * Select Logout and other Drop-down items passed via props.
 
@@ -42,7 +69,6 @@ Gives some brief information about an associate For the batch information page. 
 Functionalities:
 * Display Associate Card Model (gives more info about the associate)
 * calculates average test score of associate
-*
 
 ## Associate Card Factory
 Builds Associate Cards and places them in the carousel (in Batch Information)
