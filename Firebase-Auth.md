@@ -11,7 +11,7 @@
 ## What is Firebase Auth?
 
 
-## Utilizing Amplify / Cognito.
+## Utilizing Firebase Auth.
 
 
 ## Instructions for the Next Sprint.
