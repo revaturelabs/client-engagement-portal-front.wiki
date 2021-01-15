@@ -10,7 +10,7 @@ Firebase is Google's mobile and web development platform and is a software as a 
 
 ## What is Firebase Authentication?
 
-Firebase Authentication provides backend services, easy-to-use SKDs, and ready-made UI libraries to authenticate users to an application. It supports authentication using passwords, phone numbers, and popular federated identity providers like Google, Facebook and Twitter.
+Firebase Authentication provides backend services, easy-to-use SDKs, and ready-made UI libraries to authenticate users to an application. It supports authentication using passwords, phone numbers, and popular federated identity providers like Google, Facebook and Twitter.
 
 Firebase Authentication integrates tightly with other Firebase services, and it leverages industry standards like OAuth 2.0 and OpenID Connect, so it can be easily integrated with a custom backend. Creating new users is as easy as a single method call on the firebase object. Same with signIn, signOut, and other authentication checks/calls.
 
