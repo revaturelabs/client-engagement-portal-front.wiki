@@ -26,6 +26,11 @@ Contains:
 * Batch Cards
 ## Loading Page
 intermediary page to determine what type of account the user is and redirects them appropriately
+## Messages Page
+Contains:
+* MessageModal
+* Messages
+  * ReplyModal
 ## Login Component
 Contains:
 * Login Component
@@ -90,6 +95,19 @@ Main component for Batch Information Page. Displays the detailed batch informati
 
 ##  Login Component
 Renders the Login form on the login page for clients or admins to login.
+
+## MessageModal
+Renders a ReactStrap Modal with a ReactStrap Form where a user can send a new message to the other party.
+* Admin - Sends message to specified Client
+  * Title - HTML <input/> type: text, for titling your message.
+  * Client - ReactStrap type: selected, for choosing a client to send a message to.
+  * Message - ReactStrap type: textArea, for writing your message.
+* Client - Sends one message to "all" admins (no admin-id specified, but all admins will see message)
+  * Title - HTML <input/> type: text, for titling your message.
+  * Message - ReactStrap type: textArea, for writing your message.
+
+## ReplyModal
+Renders a ReactStrap Modal with a ReactStrap Form where a user can reply to a given message. The same view is given for clients and admins.
 
 ## New Client Button
 Renders a button on admin page that you can click to open up a modal to create a new user (Client Or Admin)
