@@ -96,6 +96,9 @@ Main component for Batch Information Page. Displays the detailed batch informati
 ##  Login Component
 Renders the Login form on the login page for clients or admins to login.
 
+## Messages
+Fetches and renders messages from the database by the logged in users email. Shows both messages sent and received by user. All admins see the same messages by clients, even if a specific admin_id is attached to the message.
+
 ## MessageModal
 Renders a ReactStrap Modal with a ReactStrap Form where a user can send a new message to the other party.
 * Admin - Sends message to specified Client
