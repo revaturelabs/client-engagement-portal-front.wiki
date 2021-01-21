@@ -83,6 +83,9 @@ Builds Associate Cards and places them in the carousel (in Batch Information)
 ## Batch Average Graph
 Generates a bar graph showing the average assessment score by associate.
 
+## Performance Standings Graph
+Generates a doughnut graph displaying the current performance of the batch based on each associate's overall grade average.
+
 ## Batch Card
 Displays a summary of a particular batch in a compact card format for the client after the batch has been mapped to that client.
 * creates a button that will redirect to the batch information page and passes along props required to populate that page.
