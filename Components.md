@@ -121,14 +121,14 @@ Renders a button on admin page that you can click to open up a modal to create a
 
 ## Plan Intervention Modal
 Renders a button on batch information page that opens modal for client to request intervention with a batch.
-When the client sends a request, all administrators will receive an email notification containing the client request message.
+When the client sends a request, all administrators will receive an email notification containing the client request message. Then, a new message will be sent to admins based on the request message.
 
 ## Request Batch Card
 Default content to display when the signed in client has no batches.
 
 ## Request Batch Card Modal
 Renders a button on batch card page that opens modal for client to request more batches.
-When the client sends a request, all administrators will receive an email notification containing the client request message.
+When the client sends a request, all administrators will receive an email notification containing the client request message. Then, a new message will be sent to admins based on the request message.
 ...
 
 
